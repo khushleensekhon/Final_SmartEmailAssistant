@@ -8,7 +8,6 @@ let currentUserId = null;
 let users = [];
 let emails = [];
 let categories = [];
-let templates = [];
 let followUps = [];
 
 // Initialize the application

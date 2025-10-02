@@ -1,4 +1,4 @@
-com/smartemail/emailservice/controller/EmailController.class
-com/smartemail/emailservice/controller/TemplateController.class
-com/smartemail/emailservice/controller/CategoryController.class
-com/smartemail/emailservice/controller/FollowUpController.class
+com\smartemail\emailservice\controller\TemplateController.class
+com\smartemail\emailservice\controller\CategoryController.class
+com\smartemail\emailservice\controller\FollowUpController.class
+com\smartemail\emailservice\controller\EmailController.class
